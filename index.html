@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bayu Agung Nugraha • Portfolio</title>
+    <link rel="icon" type="image/png" href="assets/img/earth.png" />
+    <meta name="description" content="Portfolio Bayu Agung Nugraha — IT Support, Front End & Research Staff" />
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- AOS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/navbar.css" />
+    <link rel="stylesheet" href="assets/css/hero.css" />
+    <link rel="stylesheet" href="assets/css/about.css" />
+    <link rel="stylesheet" href="assets/css/skills.css" />
+    <link rel="stylesheet" href="assets/css/experience.css" />
+    <link rel="stylesheet" href="assets/css/project.css" />
+    <link rel="stylesheet" href="assets/css/contact.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="mainNav" class="navbar navbar-expand-lg navbar-dark custom-navbar">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+            <div class="brand-mark me-2">BN</div>
+            <div class="brand-text">
+                <div class="fw-bold">Bayu Agung Nugraha</div>
+                <small class="role-text">IT Support • Front End • Research Staff</small>
+            </div>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero-section position-relative overflow-hidden">
+    <div class="hero-bg"></div>
+    <canvas id="heroCanvas"></canvas>
+
+    <div class="container position-relative" style="z-index: 2">
+        <div class="row align-items-center py-5">
+            <div class="col-lg-6 text-white" data-aos="fade-right">
+                <h1 class="display-5 fw-bold mb-3">Hello — I'm <span class="accent">Bayu Agung</span></h1>
+                <h5 id="typing" class="fw-normal mb-4 text-warning"></h5>
+                <p class="lead mb-4">IT Support & Front End Developer with experience in system testing, server configuration, Android dashboard development, and embedded systems.</p>
+
+                <div class="d-flex gap-2">
+                    <a href="#projects" class="btn btn-outline-warning btn-lg">See Portfolio</a>
+                    <a href="#contact" class="btn btn-outline-light btn-lg">Contact Me</a>
+                </div>
+
+                <div class="mt-4">
+                    <small class="text-light">Languages: <span class="badge bg-light text-dark">Indonesia</span></small>
+                </div>
+            </div>
+
+            <div class="col-lg-6 text-center" data-aos="fade-left">
+                <div class="profile-card shadow-lg floating-photo mx-auto">
+                    <img src="assets/img/profile.png" class="img-fluid profile-photo" alt="Profile" />
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="about-section py-5 position-relative">
+    <div class="about-bg"></div>
+    <div class="container" data-aos="fade-up">
+        <div class="row align-items-center gy-4">
+            <div class="col-lg-6 text-white">
+                <small class="text-accent fw-semibold">Get to know me</small>
+                <h3 class="fw-bold mb-3">About Me</h3>
+                <p class="lead text-light">
+                    Saya seorang mahasiswa S1 Sistem Informasi semester 7 dan lulusan SMK Teknik Komputer & Jaringan. Berpengalaman sebagai IT Support, Research Staff, dan Front End Developer.
+                </p>
+                <a href="assets/CV_Bayu_Agung.pdf" target="_blank" class="btn btn-outline-warning btn-lg"><i class="bi bi-newspaper me-2"></i>Resume</a>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="row g-3" data-aos="fade-left">
+                    <div class="col-6"><div class="info-card shadow-sm"><h3 class="counter" data-target="4">0</h3><small>Years Experience</small></div></div>
+                    <div class="col-6"><div class="info-card shadow-sm"><h3 class="counter" data-target="3">0</h3><small>Projects</small></div></div>
+                    <div class="col-6"><div class="info-card shadow-sm"><h3><i class="bi bi-cpu-fill text-accent"></i></h3><small>Hardware & Embedded</small></div></div>
+                    <div class="col-6"><div class="info-card shadow-sm"><h3><i class="bi bi-code-slash text-accent"></i></h3><small>Front End Development</small></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="skills-section py-5 position-relative">
+    <div class="container" data-aos="fade-up">
+        <div class="text-center mb-5 text-white">
+            <h3 class="fw-bold">Skills & Expertise</h3>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <div class="skill-card p-4 shadow-sm">
+                    <h5 class="text-accent mb-3"><i class="bi bi-code-slash me-2"></i>Technical Skills</h5>
+                    <div class="tech-grid">
+                        <div class="tech-item" data-skill="HTML"><i class="bi bi-filetype-html"></i><span>HTML</span></div>
+                        <div class="tech-item"><i class="bi bi-filetype-css"></i><span>CSS</span></div>
+                        <div class="tech-item"><i class="bi bi-bootstrap"></i><span>Bootstrap</span></div>
+                        <div class="tech-item"><i class="bi bi-fire"></i><span>CodeIgniter</span></div>
+                        <div class="tech-item"><i class="bi bi-cpu"></i><span>Networking</span></div>
+                        <div class="tech-item"><i class="bi bi-android"></i><span>Android Dev</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="skill-card p-4 shadow-sm">
+                    <h5 class="text-accent mb-3"><i class="bi bi-people-fill me-2"></i>Soft Skills</h5>
+                    <div class="soft-skill-tags">
+                        <span>Communication</span>
+                        <span>Problem Solving</span>
+                        <span>Teamwork</span>
+                        <span>Time Management</span>
+                        <span>Adaptability</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="experience-section py-5 position-relative">
+    <div class="container" data-aos="fade-up">
+        <div class="text-center mb-5 text-white">
+            <h3 class="fw-bold">Experience</h3>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item left" data-aos="fade-right">
+                <div class="timeline-icon"><i class="bi bi-diagram-3-fill"></i></div>
+                <div class="timeline-content shadow-sm">
+                    <span class="timeline-date">2023</span>
+                    <h5>IT Support — <span class="text-accent">PT Infiniti Putera Omega
